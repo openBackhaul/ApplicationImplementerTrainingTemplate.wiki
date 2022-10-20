@@ -6,9 +6,39 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
 # Agenda
 
-## Updates to be shared
+## Updates 
+**Update#1 :**
+In the shared OAS specification file , in the schema definition for all the attributes related to "address" , domain-name was also included as an option.
+Currently , the generic npm packages for ApplicationPattern and BasicServices version 1.0.0 has implementation that doesn’t consists of dealing with the domain-name.
+The concepts related to domain-name will be added in version 2.0.0.
+ 
+So , after finishing the activity provided for integrating basic services , few of the basic services might have not worked as expected.
+Hence , removed the domain-name attribute from the specification in the main application implementers training template and other replicated repositories.
+Reference :
+https://github.com/openBackhaul/ApplicationImplementerTrainingTemplate/issues/13
+
+Additionally , for the repository provided for Mentopolis , since already they started the activity , in the server side stub too included this changes.
+Reference :
+https://github.com/openBackhaul/M-ApplicationAbbreviationExtractor/issues/34
+
+**Update#2 :**
+In the shared OAS specification file , the uuids are modelled based on the proposals intended for version 2.0.0. 
+And since the generic npm package for BasicServices version 1.0.0 doesn’t have implemented for this latest uuid , the following two basic services will not work , 
+register-yourself
+update-operation-key
+
+In the configuration JSON file and openApi.yaml file , if we change the uuid and regular expression that corresponds to this new uuid structure , then this will be resolved. But for now , this is fine.
 
 ## Q/A
+**Question#1 :**
+https://github.com/openBackhaul/M-ApplicationAbbreviationExtractor/pull/31#discussion_r998172263
+**Clarification :**
+In the roadmap , 
+in the Dependencies and Initial Configuration --> Read Authorization
+we have the details included , 
+https://github.com/openBackhaul/ApplicationPattern/blob/develop/doc/ImplementingApplications/ConceptOfAuthenticationAuthorization/ConceptOfAuthenticationAuthorization.md
+
+## Feedback
 
 ## Issue tracking
 
