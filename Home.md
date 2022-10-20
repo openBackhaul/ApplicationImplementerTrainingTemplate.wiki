@@ -1,0 +1,7 @@
+Welcome to the ApplicationImplementerTrainingTemplate wiki!
+
+Table of Content
+
+* Meeting Minutes
+  * [2022-10-20](https://github.com/openBackhaul/ApplicationImplementerTrainingTemplate/wiki/2022-10-20-Implementer-training-call) 
+
