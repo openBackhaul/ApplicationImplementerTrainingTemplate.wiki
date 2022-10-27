@@ -8,6 +8,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
 ## Updates 
 
+* Currently , Mentopolis completed the training and in the next week the individual service related implementation activity will be taken.
 
 
 ## Q/A
@@ -16,13 +17,14 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
 ## Feedback
 
-**Feedback#1**
-     
-Require access to test environment to deploy and test the applications.
+* Received a feedback that, from the provided training documents able to understand the concepts.
 
 ## Issue tracking
 
+## Discussion
 
+* Discussed about the Core Applications and their purpose.
+* Shared the details about the new changes in ApplicationPattern V2.0.0 to get a view of the new concepts.
 
 END OF THE MEETING
 
