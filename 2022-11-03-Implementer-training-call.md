@@ -8,6 +8,7 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
 - Updates regarding Individual service implementation. If any need for clarification?
 - Version 2.0.0 AP. 
+- Discussed about getting access to lab environment.
 
 ## Updates 
 
@@ -21,6 +22,11 @@ Web Conference: [link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
 
 ## Issue tracking
+* https://github.com/openBackhaul/ApplicationImplementerTrainingTemplate/issues/17 - Discussed about the issue and need up update the training material
+* New issue needs to be created to integrate both the activities in the following , 
+
+![image](https://user-images.githubusercontent.com/62344562/199762177-1625f324-9e28-4512-ac66-e1a608a68b16.png)
+
 
 ## Discussion
 
